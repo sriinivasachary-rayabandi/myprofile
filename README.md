@@ -1,6 +1,4 @@
-# myprofile
-
-# Srinivasa Chary Rayabandi
+# Srinivasa Chary Rayabandi (Srini)
 
 ### Senior Technology & Transformation Leader
 

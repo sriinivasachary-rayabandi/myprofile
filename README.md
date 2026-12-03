@@ -39,6 +39,6 @@ I am a global technology and transformation leader with extensive experience in 
 
 ## Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn](https://www)
 
 [Download My Resume](resume.pdf)
